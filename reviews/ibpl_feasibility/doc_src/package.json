@@ -1,0 +1,11 @@
+{
+  "name": "ibpl-feasibility-review",
+  "private": true,
+  "description": "Generator for the IBPL feasibility-study technical review (.docx, RMIT HSW style)",
+  "scripts": {
+    "build": "python ../ibpl_rls_estimate.py --json rls.json && node build_review.js ../IBPL_Feasibility_Technical_Review_Rev0.1.docx"
+  },
+  "dependencies": {
+    "docx": "^9.7.2"
+  }
+}
